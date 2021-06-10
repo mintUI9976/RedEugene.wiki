@@ -6,4 +6,4 @@
 - cached job name
 - cached timeunit
 - cached future
-- [by EugeneJob ;)](https://github.com/mintUI9976/RedEugene/blob/master/src/main/java/com/zyonicsoftware/minereaper/objects/EugeneJob.java)
+- [declaration by EugeneJob ;)](https://github.com/mintUI9976/RedEugene/blob/master/src/main/java/com/zyonicsoftware/minereaper/objects/EugeneJob.java)
