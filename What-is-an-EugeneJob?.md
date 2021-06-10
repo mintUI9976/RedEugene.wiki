@@ -1,0 +1,9 @@
+- is a job system to cached information about your execution
+- cached current thread
+- cached count of execution -> Executor / Scheduler
+- cached alive state OPEN / CLOSED
+- cached runnable state EXECUTOR / SCHEDULER
+- cached job name
+- cached timeunit
+- cached future
+- [by EugeneJob ;)](https://github.com/mintUI9976/RedEugene/blob/master/src/main/java/com/zyonicsoftware/minereaper/objects/EugeneJob.java)
